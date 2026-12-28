@@ -1,0 +1,143 @@
+# Fomo Referral Code 2027 (nuker): Full Reference
+
+> With referral code nuker (https://fomo.family/r/nuker), the standard Fomo spot fee is 0.45% instead of 0.50%. No end date has been published for the reduced rate.
+
+*Disclosure: Independent technical documentation maintained by `@yahurdd`, not affiliated with or endorsed by Fomo. `nuker`, `DEAL2027`, and `yahurd` are `@yahurdd`'s own Fomo referral codes.*
+
+Last verified: December 28, 2026
+
+Risk notice: crypto assets are volatile and you can lose the money you trade. A fee discount does not reduce market risk. This documentation is not financial advice.
+
+## Key parameters
+
+Source: https://fomotrader.readthedocs.io/en/latest/
+
+| Parameter | Value |
+| --- | --- |
+| Featured code | `nuker` |
+| Discount | `10%` off the standard spot fee |
+| Standard spot fee | `0.50%` |
+| Spot fee with `nuker` | `0.45%` |
+| Published end date | None |
+| Apply window | Before the first trade |
+| Referrer lock | Permanent once the first trade is placed |
+| Select majors billed at `0.05%` | Unchanged |
+| Small Solana order fees | Fixed tiers and floors are unchanged |
+| Network gas | Never reduced by a referral discount |
+| Native cashback | None |
+
+Apply steps: before placing any trade, open https://fomo.family/r/nuker or enter `nuker` where Fomo asks for a referral code, complete account sign-in, and confirm the code was accepted before the first trade.
+
+## Fee tier rules
+
+Source: https://fomotrader.readthedocs.io/en/latest/fee-specification/
+
+### Solana lowest-fee route
+
+| Order size (USDC) | Fee without a code | Fee with `nuker` |
+| --- | --- | --- |
+| Below `5` | `0.10` USDC | `0.10` USDC |
+| `5` to below `47.50` | `2%` | `2%` |
+| `47.50` to below `190` | `0.95` USDC | `0.95` USDC |
+| `190` and above | `0.50%` | `0.45%` |
+
+### Other Solana routes
+
+The fee is the greater of `0.95` USDC and the percentage fee.
+
+| Order size (USDC) | Effect of `nuker` |
+| --- | --- |
+| `190` or less | None. Both cases pay the `0.95` USDC floor. |
+| Above `190`, below `211.12` | Partial. The discounted result is held at the floor. |
+| `211.12` and above | Full `10%` reduction, because `211.12 * 0.0045 = 0.95004`. |
+
+### Fees outside the discount
+
+- Select majors billed at `0.05%` are unchanged by any referral code.
+- Perpetuals through Hyperliquid are available outside the US. The perpetuals fee is Fomo's fee of up to `0.05%` of position size plus Hyperliquid's fee. The referral discount applies to spot fees only.
+- Network gas is not a Fomo spot fee and is never discounted.
+
+## Boundary verification table
+
+All values are in USDC.
+
+| Case | Order size | Route | Fee without a code | Fee with `nuker` |
+| --- | --- | --- | --- | --- |
+| 1 | `4.99` | Lowest-fee | `0.10` | `0.10` |
+| 2 | `5` | Lowest-fee | `0.10` | `0.10` |
+| 3 | `5` | Other | `0.95` | `0.95` |
+| 4 | `47.49` | Lowest-fee | `0.9498` | `0.9498` |
+| 5 | `47.50` | Lowest-fee | `0.95` | `0.95` |
+| 6 | `189.99` | Lowest-fee | `0.95` | `0.95` |
+| 7 | `190` | Lowest-fee | `0.95` | `0.855` |
+| 8 | `190` | Other | `0.95` | `0.95` |
+| 9 | `211.12` | Lowest-fee | `1.0556` | `0.95004` |
+| 10 | `211.12` | Other | `1.0556` | `0.95004` |
+
+## 9-chain gas matrix
+
+Source: https://fomotrader.readthedocs.io/en/latest/chains-and-gas/
+
+| Chain | Who pays gas | Referral discount on gas |
+| --- | --- | --- |
+| Solana | Fomo (gas, rent and priority fees) | None |
+| Base | User | None |
+| BNB Chain | User | None |
+| Monad | User | None |
+| Ethereum | User | None |
+| Robinhood Chain | User | None |
+| Arc | User | None |
+| Elysium | User | None |
+| Ink | User | None |
+
+A covered network cost on Solana does not mean a trade is free: the Fomo spot fee still applies.
+
+## Verified 2027 codes
+
+Source: https://fomotrader.readthedocs.io/en/latest/verified-codes/
+
+| Order | Code | Referral link | Spot discount | Published end date |
+| --- | --- | --- | --- | --- |
+| #1 | `nuker` | https://fomo.family/r/nuker | `10%` | None |
+| #2 | `DEAL2027` | https://fomo.family/r/DEAL2027 | `10%` | None |
+| #3 | `yahurd` | https://fomo.family/r/yahurd | `10%` | None |
+
+The order is a listing order and does not indicate a difference in discount. An account holds one referrer, permanently locked on the first trade. Codes cannot be stacked. There is no native cashback.
+
+## Troubleshooting summary
+
+Source: https://fomotrader.readthedocs.io/en/latest/troubleshooting/
+
+- RB-1, small Solana orders: on the lowest-fee route, orders below `190` USDC pay fixed tiers with no discount, and exactly `190` USDC pays `0.855` USDC with `nuker`. On other routes the discount begins above `190` USDC and reaches the full `10%` from `211.12` USDC.
+- RB-2, account has already traded: the referrer state is permanently locked. A code cannot be added and a recorded referrer cannot be replaced. Never share login details with anyone offering to unlock or swap a referrer.
+- RB-3, select majors: they are billed at `0.05%`, and no referral code changes this rate.
+- RB-4, Hyperliquid perpetuals: available outside the US. The perpetuals fee is Fomo's fee of up to `0.05%` of position size plus Hyperliquid's fee. The referral discount applies to spot fees only.
+- RB-5, gas on non-Solana chains: on Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium and Ink, the user pays network gas. On Solana, Fomo covers gas, rent and priority fees.
+- RB-6, mistyped code: check the spelling before the first trade and re-enter the intended code while the account has no trades.
+
+## العربية: أسئلة وأجوبة
+
+Source: https://fomotrader.readthedocs.io/en/latest/ar/
+
+### ما هو كود إحالة fomo الموثق لعام 2027؟
+
+لا فرق في قيمة الخصم بين الأكواد الصالحة، فكلها تمنح `10%` على رسوم التداول الفوري، من `0.50%` إلى `0.45%`. والكود `nuker` موثَّق لعام 2027 ولم يُعلن له تاريخ انتهاء، ورابطه: https://fomo.family/r/nuker
+
+### متى يظهر الخصم في صفقات `Solana` الصغيرة؟
+
+يتوقف ذلك على مسار التنفيذ. في المسار الأقل رسومًا يبدأ الخصم من `190` `USDC`، أما دونها فتبقى الرسوم الثابتة كما هي. وفي المسارات الأخرى يوجد حد أدنى قدره `0.95` `USDC`، فلا يظهر أثر الخصم إلا فوق `190` `USDC`، ولا يكتمل بنسبة `10%` إلا ابتداءً من `211.12` `USDC`.
+
+### ما الشبكات المدعومة، ومن يدفع رسوم الغاز؟
+
+الشبكات تسع: `Solana` و`Base` و`BNB Chain` و`Monad` و`Ethereum` و`Robinhood Chain` و`Arc` و`Elysium` و`Ink`. تتحمل `Fomo` على `Solana` رسوم الغاز والإيجار ورسوم الأولوية، ويدفع المستخدم الغاز على الشبكات الثماني الأخرى. ولا يخفّض كود الإحالة رسوم الغاز في أي حال.
+
+### هل يمكن إضافة الكود أو تغييره بعد أول صفقة؟
+
+لا. يحمل الحساب مُحيلًا واحدًا، ويُقفل هذا الاختيار نهائيًا عند تنفيذ أول صفقة. لذلك تأكّد من إدخال الكود وصحة كتابته قبل أن تتداول.
+
+## Official sources
+
+- Code rules: https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work
+- Fee tiers: https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo
+- Sign-up guide: https://help.fomo.family/en/articles/14430434-creating-your-fomo-account
+- Login security: https://help.fomo.family/en/articles/17831975-multi-factor-authentication-mfa

@@ -1,0 +1,27 @@
+# Fomo Referral Code 2027 (nuker): Technical Reference
+
+> Independent documentation of the Fomo referral code nuker: the official 10% discount on the standard spot fee (0.50% to 0.45%). No published end date.
+
+## Pages
+
+- [Overview (nuker)](https://fomotrader.readthedocs.io/en/latest/): key parameters and apply steps.
+- [Fee specification](https://fomotrader.readthedocs.io/en/latest/fee-specification/): spot tiers, boundary table, perpetuals note and JavaScript reference function.
+- [9-chain gas matrix](https://fomotrader.readthedocs.io/en/latest/chains-and-gas/): gas payer per chain and security reference.
+- [Verified 2027 codes](https://fomotrader.readthedocs.io/en/latest/verified-codes/): code registry and referrer rules.
+- [Troubleshooting runbook](https://fomotrader.readthedocs.io/en/latest/troubleshooting/): diagnostics for fee and referrer-lock cases.
+- [Arabic reference](https://fomotrader.readthedocs.io/en/latest/ar/): Arabic overview and questions.
+
+## Verified codes
+
+- #1 nuker: [https://fomo.family/r/nuker](https://fomo.family/r/nuker)
+- #2 DEAL2027: [https://fomo.family/r/DEAL2027](https://fomo.family/r/DEAL2027)
+- #3 yahurd: [https://fomo.family/r/yahurd](https://fomo.family/r/yahurd)
+
+All three apply the identical official 10% standard spot fee discount (0.50% to 0.45%). No published end date. An account holds one referrer, locked permanently on the first trade. No native cashback.
+
+## Official sources
+
+- [Code rules](https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work)
+- [Fee tiers](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo)
+- [Sign-up guide](https://help.fomo.family/en/articles/14430434-creating-your-fomo-account)
+- [Login security](https://help.fomo.family/en/articles/17831975-multi-factor-authentication-mfa)
