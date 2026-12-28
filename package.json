@@ -1,0 +1,8 @@
+{
+  "name": "fomotrader-fee-spec",
+  "version": "1.0.0",
+  "description": "Verified 2027 Fomo spot & referral fee calculator and technical specification (code: nuker).",
+  "license": "MIT",
+  "main": "src/fomoSpotFee.js",
+  "scripts": { "test": "node test.js" }
+}

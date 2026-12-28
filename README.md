@@ -1,2 +1,32 @@
-# fomotrader-docs
-Verified 2027 Fomo referral code (nuker) &amp; trading fee specification library + Read the Docs technical reference.
+# Fomo Referral Code 2027 (nuker): Technical Reference
+
+Source for an independent MkDocs reference covering the Fomo referral code `nuker`: spot fee rules, Solana fee tiers, network gas, troubleshooting and an Arabic page.
+
+*Disclosure: Independent technical documentation maintained by `@yahurdd`, not affiliated with or endorsed by Fomo. `nuker` is `@yahurdd`'s own Fomo referral code.*
+
+## Links
+
+- Documentation: [https://fomotrader.readthedocs.io/en/latest/](https://fomotrader.readthedocs.io/en/latest/)
+- Referral link for `nuker`: [https://fomo.family/r/nuker](https://fomo.family/r/nuker)
+- Companion site: [https://fomotrader.app/](https://fomotrader.app/)
+
+## Reference fee package
+
+`src/fomoSpotFee.js` is an MIT-licensed reference package: the JavaScript fee function from the fee specification, described in the documentation at [https://fomotrader.readthedocs.io/en/latest/](https://fomotrader.readthedocs.io/en/latest/). See `LICENSE`. It is tested with:
+
+```bash
+npm test
+```
+
+## Local build
+
+Use a virtual environment with Python 3.12:
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+mkdocs serve
+```
+
+Read the Docs builds the project from `.readthedocs.yaml`.
