@@ -8,7 +8,7 @@ With referral code **`nuker`** ([https://fomo.family/r/nuker](https://fomo.famil
 
 *Disclosure: Independent technical documentation maintained by `@yahurdd`, not affiliated with or endorsed by Fomo. `nuker`, `DEAL2027`, and `yahurd` are `@yahurdd`'s own Fomo referral codes.*
 
-Last verified: December 28, 2026
+Last verified: January 1, 2027
 
 This reference specifies how the Fomo referral code (also searched as a Fomo invite code for 2027) behaves: which fee it changes, which fees it leaves alone, and when it must be applied.
 
@@ -43,7 +43,7 @@ This reference specifies how the Fomo referral code (also searched as a Fomo inv
 | Page | Use it for |
 | --- | --- |
 | [Fee specification](fee-specification.md) | Tier rules, boundary values and a JavaScript fee function |
-| [9-chain gas matrix](chains-and-gas.md) | Who pays network gas on each chain |
+| [10-chain gas matrix](chains-and-gas.md) | Who pays network gas on each chain |
 | [Verified 2027 codes](verified-codes.md) | The code registry and referrer rules |
 | [Troubleshooting runbook](troubleshooting.md) | Unexpected fees and referrer-lock cases |
 | [Arabic reference](ar.md) | The Arabic-language guide |

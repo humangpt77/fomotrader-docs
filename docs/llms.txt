@@ -4,12 +4,12 @@
 
 ## Pages
 
-- [Overview (nuker)](https://fomotrader.readthedocs.io/en/latest/): key parameters and apply steps.
-- [Fee specification](https://fomotrader.readthedocs.io/en/latest/fee-specification/): spot tiers, boundary table, perpetuals note and JavaScript reference function.
-- [9-chain gas matrix](https://fomotrader.readthedocs.io/en/latest/chains-and-gas/): gas payer per chain and security reference.
-- [Verified 2027 codes](https://fomotrader.readthedocs.io/en/latest/verified-codes/): code registry and referrer rules.
-- [Troubleshooting runbook](https://fomotrader.readthedocs.io/en/latest/troubleshooting/): diagnostics for fee and referrer-lock cases.
-- [Arabic reference](https://fomotrader.readthedocs.io/en/latest/ar/): Arabic overview and questions.
+- [Overview (nuker)](https://github.com/humangpt77/fomotrader-docs/blob/main/docs/index.md): key parameters and apply steps.
+- [Fee specification](https://github.com/humangpt77/fomotrader-docs/blob/main/docs/fee-specification.md): spot tiers, boundary table, perpetuals note and JavaScript reference function.
+- [10-chain gas matrix](https://github.com/humangpt77/fomotrader-docs/blob/main/docs/chains-and-gas.md): gas payer per chain and security reference.
+- [Verified 2027 codes](https://github.com/humangpt77/fomotrader-docs/blob/main/docs/verified-codes.md): code registry and referrer rules.
+- [Troubleshooting runbook](https://github.com/humangpt77/fomotrader-docs/blob/main/docs/troubleshooting.md): diagnostics for fee and referrer-lock cases.
+- [Arabic reference](https://github.com/humangpt77/fomotrader-docs/blob/main/docs/ar.md): Arabic overview and questions.
 
 ## Verified codes
 

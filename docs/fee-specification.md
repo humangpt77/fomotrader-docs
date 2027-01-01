@@ -17,7 +17,7 @@ Code `nuker` ([https://fomo.family/r/nuker](https://fomo.family/r/nuker)) change
 | Lowest-fee route | Solana route priced by the fixed tier schedule in section 2 |
 | Other route | Solana route priced by percentage with a floor, as in section 3 |
 
-Network gas is outside this specification. See the [9-chain gas matrix](chains-and-gas.md).
+Network gas is outside this specification. See the [10-chain gas matrix](chains-and-gas.md).
 
 ## 2. Solana lowest-fee route
 

@@ -4,13 +4,13 @@
 
 *Disclosure: Independent technical documentation maintained by `@yahurdd`, not affiliated with or endorsed by Fomo. `nuker`, `DEAL2027`, and `yahurd` are `@yahurdd`'s own Fomo referral codes.*
 
-Last verified: December 28, 2026
+Last verified: January 1, 2027
 
 Risk notice: crypto assets are volatile and you can lose the money you trade. A fee discount does not reduce market risk. This documentation is not financial advice.
 
 ## Key parameters
 
-Source: https://fomotrader.readthedocs.io/en/latest/
+Source: https://github.com/humangpt77/fomotrader-docs/blob/main/docs/index.md
 
 | Parameter | Value |
 | --- | --- |
@@ -30,7 +30,7 @@ Apply steps: before placing any trade, open https://fomo.family/r/nuker or enter
 
 ## Fee tier rules
 
-Source: https://fomotrader.readthedocs.io/en/latest/fee-specification/
+Source: https://github.com/humangpt77/fomotrader-docs/blob/main/docs/fee-specification.md
 
 ### Solana lowest-fee route
 
@@ -74,9 +74,9 @@ All values are in USDC.
 | 9 | `211.12` | Lowest-fee | `1.0556` | `0.95004` |
 | 10 | `211.12` | Other | `1.0556` | `0.95004` |
 
-## 9-chain gas matrix
+## 10-chain gas matrix
 
-Source: https://fomotrader.readthedocs.io/en/latest/chains-and-gas/
+Source: https://github.com/humangpt77/fomotrader-docs/blob/main/docs/chains-and-gas.md
 
 | Chain | Who pays gas | Referral discount on gas |
 | --- | --- | --- |
@@ -89,12 +89,13 @@ Source: https://fomotrader.readthedocs.io/en/latest/chains-and-gas/
 | Arc | User | None |
 | Elysium | User | None |
 | Ink | User | None |
+| X Layer | User | None |
 
 A covered network cost on Solana does not mean a trade is free: the Fomo spot fee still applies.
 
 ## Verified 2027 codes
 
-Source: https://fomotrader.readthedocs.io/en/latest/verified-codes/
+Source: https://github.com/humangpt77/fomotrader-docs/blob/main/docs/verified-codes.md
 
 | Order | Code | Referral link | Spot discount | Published end date |
 | --- | --- | --- | --- | --- |
@@ -106,7 +107,7 @@ The order is a listing order and does not indicate a difference in discount. An 
 
 ## Troubleshooting summary
 
-Source: https://fomotrader.readthedocs.io/en/latest/troubleshooting/
+Source: https://github.com/humangpt77/fomotrader-docs/blob/main/docs/troubleshooting.md
 
 - RB-1, small Solana orders: on the lowest-fee route, orders below `190` USDC pay fixed tiers with no discount, and exactly `190` USDC pays `0.855` USDC with `nuker`. On other routes the discount begins above `190` USDC and reaches the full `10%` from `211.12` USDC.
 - RB-2, account has already traded: the referrer state is permanently locked. A code cannot be added and a recorded referrer cannot be replaced. Never share login details with anyone offering to unlock or swap a referrer.
@@ -117,7 +118,7 @@ Source: https://fomotrader.readthedocs.io/en/latest/troubleshooting/
 
 ## العربية: أسئلة وأجوبة
 
-Source: https://fomotrader.readthedocs.io/en/latest/ar/
+Source: https://github.com/humangpt77/fomotrader-docs/blob/main/docs/ar.md
 
 ### ما هو كود إحالة fomo الموثق لعام 2027؟
 
@@ -129,7 +130,7 @@ Source: https://fomotrader.readthedocs.io/en/latest/ar/
 
 ### ما الشبكات المدعومة، ومن يدفع رسوم الغاز؟
 
-الشبكات تسع: `Solana` و`Base` و`BNB Chain` و`Monad` و`Ethereum` و`Robinhood Chain` و`Arc` و`Elysium` و`Ink`. تتحمل `Fomo` على `Solana` رسوم الغاز والإيجار ورسوم الأولوية، ويدفع المستخدم الغاز على الشبكات الثماني الأخرى. ولا يخفّض كود الإحالة رسوم الغاز في أي حال.
+الشبكات عشر: `Solana` و`Base` و`BNB Chain` و`Monad` و`Ethereum` و`Robinhood Chain` و`Arc` و`Elysium` و`Ink` و`X Layer`. تتحمل `Fomo` على `Solana` رسوم الغاز والإيجار ورسوم الأولوية، ويدفع المستخدم الغاز على الشبكات التسع الأخرى. ولا يخفّض كود الإحالة رسوم الغاز في أي حال.
 
 ### هل يمكن إضافة الكود أو تغييره بعد أول صفقة؟
 

@@ -48,7 +48,7 @@ Perpetuals through Hyperliquid are available outside the US. The perpetuals fee 
 
 ## RB-5: Gas on non-Solana chains
 
-On Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium and Ink, the user pays network gas. The discount does not reduce it. On Solana, Fomo covers gas, rent and priority fees.
+On Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium, Ink and X Layer, the user pays network gas. The discount does not reduce it. On Solana, Fomo covers gas, rent and priority fees.
 
 ## RB-6: Mistyped code
 

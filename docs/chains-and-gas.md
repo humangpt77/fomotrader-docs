@@ -1,10 +1,10 @@
 ---
-description: "Network gas on nine chains for Fomo users: Fomo covers Solana gas, rent and priority fees, and referral code nuker never reduces gas on any network."
+description: "Network gas on ten chains for Fomo users: Fomo covers Solana gas, rent and priority fees, and referral code nuker never reduces gas on any network."
 ---
 
-# 9-Chain Gas, Custody and Security Matrix (nuker)
+# 10-Chain Gas, Custody and Security Matrix (nuker)
 
-On Solana, Fomo covers gas, rent and priority fees. On the other eight chains, the user pays gas. Code `nuker` ([https://fomo.family/r/nuker](https://fomo.family/r/nuker)) discounts the standard spot fee only and never reduces network gas.
+On Solana, Fomo covers gas, rent and priority fees. On the other nine chains, the user pays gas. Code `nuker` ([https://fomo.family/r/nuker](https://fomo.family/r/nuker)) discounts the standard spot fee only and never reduces network gas.
 
 ## Gas matrix
 
@@ -19,6 +19,7 @@ On Solana, Fomo covers gas, rent and priority fees. On the other eight chains, t
 | Arc | User | None |
 | Elysium | User | None |
 | Ink | User | None |
+| X Layer | User | None |
 
 ## Cost components
 
@@ -27,7 +28,7 @@ On Solana, Fomo covers gas, rent and priority fees. On the other eight chains, t
 | Standard spot fee | Fomo | Yes, `0.50%` to `0.45%` |
 | Solana fixed tiers and floor | Fomo | No |
 | Solana gas, rent and priority fees | Network, covered by Fomo | No |
-| Gas on the other eight chains | Network, paid by the user | No |
+| Gas on the other nine chains | Network, paid by the user | No |
 
 A covered network cost on Solana does not mean a trade is free: the Fomo spot fee still applies. See the [fee specification](fee-specification.md).
 
