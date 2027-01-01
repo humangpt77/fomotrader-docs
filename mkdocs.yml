@@ -1,6 +1,5 @@
 site_name: "Fomo Referral Code 2027 (nuker) Docs"
-site_description: "Verified 2027 Fomo referral code (nuker) docs: 10% off Fomo trading fees (0.50% to 0.45%), Solana tier math, 9-chain gas matrix, and Arabic guide."
-site_url: "https://fomotrader.readthedocs.io/en/latest/"
+site_description: "Verified 2027 Fomo referral code (nuker) docs: 10% off Fomo trading fees (0.50% to 0.45%), Solana tier math, 10-chain gas matrix, and Arabic guide."
 docs_dir: docs
 theme:
   name: material
@@ -22,7 +21,7 @@ markdown_extensions:
 nav:
   - Overview (nuker): index.md
   - Fee Specification: fee-specification.md
-  - 9-Chain Gas Matrix: chains-and-gas.md
+  - 10-Chain Gas Matrix: chains-and-gas.md
   - Verified 2027 Codes: verified-codes.md
   - Troubleshooting Runbook: troubleshooting.md
   - العربية (Arabic): ar.md

@@ -6,13 +6,13 @@ Source for an independent MkDocs reference covering the Fomo referral code `nuke
 
 ## Links
 
-- Documentation: [https://fomotrader.readthedocs.io/en/latest/](https://fomotrader.readthedocs.io/en/latest/)
+- Documentation: [https://github.com/humangpt77/fomotrader-docs/tree/main/docs](https://github.com/humangpt77/fomotrader-docs/tree/main/docs)
 - Referral link for `nuker`: [https://fomo.family/r/nuker](https://fomo.family/r/nuker)
 - Companion site: [https://fomotrader.app/](https://fomotrader.app/)
 
 ## Reference fee package
 
-`src/fomoSpotFee.js` is an MIT-licensed reference package: the JavaScript fee function from the fee specification, described in the documentation at [https://fomotrader.readthedocs.io/en/latest/](https://fomotrader.readthedocs.io/en/latest/). See `LICENSE`. It is tested with:
+`src/fomoSpotFee.js` is an MIT-licensed reference package: the JavaScript fee function from the fee specification, described in the documentation at [https://github.com/humangpt77/fomotrader-docs/tree/main/docs](https://github.com/humangpt77/fomotrader-docs/tree/main/docs). See `LICENSE`. It is tested with:
 
 ```bash
 npm test
@@ -28,5 +28,3 @@ python3 -m venv .venv
 pip install -r requirements.txt
 mkdocs serve
 ```
-
-Read the Docs builds the project from `.readthedocs.yaml`.
