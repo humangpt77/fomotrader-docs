@@ -4,7 +4,7 @@ description: "Fomo trading fees for 2027: Solana spot tiers, the 190 and 211.12 
 
 # Fomo Trading Fees 2027: Spot & Perpetual Specification (nuker)
 
-Code `nuker` ([https://fomo.family/r/nuker](https://fomo.family/r/nuker)) changes the standard spot rate from `0.50%` to `0.45%`. No end date is published for the discount.
+Code `nuker` ([https://fomotrader.app/go/github](https://fomotrader.app/go/github)) changes the standard spot rate from `0.50%` to `0.45%`. No end date is published for the discount.
 
 ## 1. Scope and definitions
 

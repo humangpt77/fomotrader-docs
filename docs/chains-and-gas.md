@@ -4,7 +4,7 @@ description: "Network gas on ten chains for Fomo users: Fomo covers Solana gas, 
 
 # 10-Chain Gas, Custody and Security Matrix (nuker)
 
-On Solana, Fomo covers gas, rent and priority fees. On the other nine chains, the user pays gas. Code `nuker` ([https://fomo.family/r/nuker](https://fomo.family/r/nuker)) discounts the standard spot fee only and never reduces network gas.
+On Solana, Fomo covers gas, rent and priority fees. On the other nine chains, the user pays gas. Code `nuker` ([https://fomotrader.app/go/github](https://fomotrader.app/go/github)) discounts the standard spot fee only and never reduces network gas.
 
 ## Gas matrix
 

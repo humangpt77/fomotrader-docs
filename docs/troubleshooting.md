@@ -4,7 +4,7 @@ description: "Runbook for Fomo fee and referrer-lock problems with code nuker: s
 
 # Troubleshooting and Referrer Lock Runbook (nuker)
 
-Use this runbook when a fee does not match the expected `0.45%` rate, or when a referral code such as `nuker` ([https://fomo.family/r/nuker](https://fomo.family/r/nuker)) can no longer be applied.
+Use this runbook when a fee does not match the expected `0.45%` rate, or when a referral code such as `nuker` ([https://fomotrader.app/go/github](https://fomotrader.app/go/github)) can no longer be applied.
 
 ## Diagnostic table
 

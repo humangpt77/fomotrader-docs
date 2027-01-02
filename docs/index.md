@@ -4,7 +4,7 @@ description: "Overview of Fomo referral code nuker for 2027: a 0.45% standard sp
 
 # Fomo Referral Code 2027: nuker Technical Overview
 
-With referral code **`nuker`** ([https://fomo.family/r/nuker](https://fomo.family/r/nuker)), the standard spot fee is `0.45%` instead of `0.50%`, and no end date has been published for the reduced rate.
+With referral code **`nuker`** ([https://fomotrader.app/go/github](https://fomotrader.app/go/github)), the standard spot fee is `0.45%` instead of `0.50%`, and no end date has been published for the reduced rate.
 
 *Disclosure: Independent technical documentation maintained by `@yahurdd`, not affiliated with or endorsed by Fomo. `nuker`, `DEAL2027`, and `yahurd` are `@yahurdd`'s own Fomo referral codes.*
 
@@ -33,7 +33,7 @@ This reference specifies how the Fomo referral code (also searched as a Fomo inv
 
 ## Quick apply
 
-1. Before placing any trade, open [https://fomo.family/r/nuker](https://fomo.family/r/nuker), or enter `nuker` where Fomo asks for a referral code.
+1. Before placing any trade, open [https://fomotrader.app/go/github](https://fomotrader.app/go/github), or enter `nuker` where Fomo asks for a referral code.
 2. Complete account sign-in.
 3. Confirm the code was accepted **before** your first trade.
 4. Place the first trade only after that check. The referrer locks at that point and cannot be added or changed later.

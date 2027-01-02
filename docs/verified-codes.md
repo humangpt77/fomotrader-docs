@@ -10,9 +10,9 @@ All three verified codes in this registry apply the identical official `10%` sta
 
 | Order | Code | Referral link | Spot discount | Published end date |
 | --- | --- | --- | --- | --- |
-| #1 | `nuker` | [https://fomo.family/r/nuker](https://fomo.family/r/nuker) | `10%` | None |
-| #2 | `DEAL2027` | [https://fomo.family/r/DEAL2027](https://fomo.family/r/DEAL2027) | `10%` | None |
-| #3 | `yahurd` | [https://fomo.family/r/yahurd](https://fomo.family/r/yahurd) | `10%` | None |
+| #1 | `nuker` | [https://fomotrader.app/go/github](https://fomotrader.app/go/github) | `10%` | None |
+| #2 | `DEAL2027` | [https://fomotrader.app/go/deal2027](https://fomotrader.app/go/deal2027) | `10%` | None |
+| #3 | `yahurd` | [https://fomotrader.app/go/yahurd](https://fomotrader.app/go/yahurd) | `10%` | None |
 
 The order is a listing order. It does not indicate a difference in discount.
 

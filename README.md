@@ -7,7 +7,7 @@ Source for an independent MkDocs reference covering the Fomo referral code `nuke
 ## Links
 
 - Documentation: [https://github.com/humangpt77/fomotrader-docs/tree/main/docs](https://github.com/humangpt77/fomotrader-docs/tree/main/docs)
-- Referral link for `nuker`: [https://fomo.family/r/nuker](https://fomo.family/r/nuker)
+- Referral link for `nuker`: [https://fomotrader.app/go/github](https://fomotrader.app/go/github)
 - Companion site: [https://fomotrader.app/](https://fomotrader.app/)
 
 ## Reference fee package
